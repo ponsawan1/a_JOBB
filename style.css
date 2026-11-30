@@ -35,3 +35,39 @@ nav {
         }
     }
 }
+
+main {
+    min-height: calc(100vh - 56px);
+    display: grid;
+    place-content: center;
+    gap: 1rem;
+    background: #fff;
+}
+
+#bad-apple {
+    width: min(92vw, 960px);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 8px solid #111;
+    background: #fff;
+    image-rendering: pixelated;
+}
+
+.controls {
+    text-align: center;
+}
+
+.controls button {
+    border: 3px solid #111;
+    background: #fff;
+    color: #111;
+    padding: 0.65rem 1.2rem;
+    font: 700 1rem sans-serif;
+    cursor: pointer;
+}
+
+.controls button:hover,
+.controls button:focus-visible {
+    background: #111;
+    color: #fff;
+}
